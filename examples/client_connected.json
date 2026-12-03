@@ -1,0 +1,4 @@
+{
+  "tcp_from_client": "reachable",
+  "mqtt_connect": "accepted"
+}

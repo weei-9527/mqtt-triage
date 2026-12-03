@@ -1,0 +1,10 @@
+{
+  "auth_rejected.json": "authentication",
+  "broker_stopped.json": "broker_stopped",
+  "network_path.json": "network_path",
+  "client_connected.json": "healthy",
+  "tcp_unreachable_only.json": "insufficient",
+  "tcp_ok_mqtt_times_out.json": "insufficient",
+  "contradiction.json": "insufficient",
+  "all_unknown.json": "insufficient"
+}

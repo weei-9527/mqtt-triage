@@ -1,0 +1,5 @@
+{
+  "broker_process": "running",
+  "tcp_from_client": "reachable",
+  "mqtt_connect": "no_response"
+}
